@@ -59,7 +59,7 @@ This website and all information, content, materials, products and services cont
 
 You understand and agree that the Voice Translator application or its affiliates, officials, employees, agents, partners, or licensors will not impose any punishment on your use of this website, your use of any website content, or any punitive, indirect, incidental, special, or consequential Or punitive damages, including but not limited to loss of profits, loss of goodwill, or data corruption. Certain jurisdictions do not allow the limitation or exclusion of liability for incidental or consequential damages. Therefore, some of the above restrictions may not apply to you.    
 
-Assure
+### Assure
 
 At our request, you agree to defend, compensate and protect the Voice Translator application and its managers, directors, agents, affiliates, licensors and suppliers from all liabilities, claims, expenses, damages and losses, including reasonable The attorney’s fees for: (a) any user-created content you provide to or through this website, (b) your use of this website, (c) you violate these terms, or (d) you violate Any rights of any other person or entity.    
 
