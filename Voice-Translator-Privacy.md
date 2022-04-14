@@ -2,7 +2,7 @@
 Your privacy is important to Our App Service. Our Privacy Policy describes how we collect, use, disclose, transfer, and store your information when you use our applications downloaded from App Store and other third-party app stores. 
 By installing and using the apps, you agree to this privacy policy and give an explicit and informed consent to the processing. If you do not agree, please do not install and use the apps. We hope our policy is straightforward and easy-to-understand. Please take a minute to review the details of our privacy practices below.
 
-# WHAT INFORMATION WE COLLECT
+## # WHAT INFORMATION WE COLLECT
 We do not collect any personal identity information from you when you download our IOS applications. To be specific, we do not require the consumers to get registered before downloading the application, nor do we keep track of the consumers' visits of our application, we even don't have a Server to store such information.
 
 # PERSONAL INFORMATION
