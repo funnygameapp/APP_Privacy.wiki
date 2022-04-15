@@ -11,7 +11,7 @@ When you post comments or use certain features of this website, you may be requi
 
 ### Privacy
 
-You understand and agree that the data you provide to us during the registration process and certain information about you obtained from your use of this website may be collected, used and disclosed in accordance with the terms of our privacy policy. We encourage you to review our privacy policy at : [Translate Go Privacy](https://github.com/funnygameapp/APP_Privacy/wiki/Voice-Translator-Privacy )
+You understand and agree that the data you provide to us during the registration process and certain information about you obtained from your use of this website may be collected, used and disclosed in accordance with the terms of our privacy policy. We encourage you to review our privacy policy at : [Translator Go Privacy](https://github.com/funnygameapp/APP_Privacy/wiki/Translator-Go-Privacy)
 
 ### Website content
 You acknowledge that this website contains information, data, software, photos, graphics, videos, text, images, fonts, sounds and other materials (collectively referred to as "content") that are protected by copyright in accordance with international copyright laws. All content on this website is owned by the Translate Go application or the licensor of the Translate Go application or a party considered to be the provider of such content. The copyright for the selection, coordination and arrangement of website content belongs to the Translate Go application. The content is for your personal, non-commercial use only. You may not publish, display, execute, modify, create new or derivative works, distribute, sell or transmit content. You will comply with all copyright notices or restrictions contained in any content accessed through this website.  
